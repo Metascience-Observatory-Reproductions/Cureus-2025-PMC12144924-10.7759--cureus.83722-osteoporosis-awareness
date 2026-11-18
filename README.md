@@ -12,6 +12,10 @@
 Silpa Chintham, Malathi S, Panneerselvam Periasamy, Sivakumar Gopalakrishnan. "Exploring Women’s Knowledge of Nutrition and Bone Health: A Preventive Focus on Osteoporosis". *Cureus* 17(5): e83722, 2025.
 DOI: [10.7759/cureus.83722](https://doi.org/10.7759/cureus.83722). Europe PMC: [PMC12144924](https://europepmc.org/article/PMC/PMC12144924).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 4, caption: "Analysis of Individual Questionnaire Items on Awareness of Dietary Factors for Osteoporosis". Columns: Q. No., Knowledge Area, Correct Responses (n=200), Incorrect Responses (n=200), Correct Responses (%), Chi-square (X²), p-value; 19 rows.
@@ -176,7 +180,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Disclosures). "All authors have declared that no financial support was received from any organization for the submitted work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
